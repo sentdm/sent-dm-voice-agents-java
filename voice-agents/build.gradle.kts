@@ -16,7 +16,7 @@ java {
 
 dependencies {
     // The one dependency: the JSON tree model and parser the frames are read and written with.
-    api("com.fasterxml.jackson.core:jackson-databind:2.18.3")
+    api("com.fasterxml.jackson.core:jackson-databind:2.18.13")
 
     testImplementation(platform("org.junit:junit-bom:5.11.4"))
     testImplementation("org.junit.jupiter:junit-jupiter")
