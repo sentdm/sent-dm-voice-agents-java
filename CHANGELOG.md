@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/sentdm/sent-dm-voice-agents-java/compare/v0.2.0...v0.2.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **sdk:** fix(voice-agents): take the dependency releases that fix published advisories ([055dbdd](https://github.com/sentdm/sent-dm-voice-agents-java/commit/055dbdd8ffd6f40a95919daa7a6f7f4f03783ac9))
+
 ## [0.2.0](https://github.com/sentdm/sent-dm-voice-agents-java/compare/v0.1.0...v0.2.0) (2026-11-02)
 
 
